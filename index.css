@@ -1,0 +1,47 @@
+body {
+    color: white;
+    background-color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: left;
+}
+
+.center {
+    text-align: center;
+}
+
+.cabeçalho {
+    text-align: center;
+    color: rgb(230, 118, 28);
+}
+
+footer img{
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+footer p {
+    margin: 20px;
+    color: rgb(230, 118, 28);
+    font-size: 12px;
+}
+
+.containers {
+    padding: 0px 50px;
+
+}
+
+.imagens {
+    display: flex;
+    justify-content: last left;
+}
+
+.Borda {
+    border-bottom: 2px solid white;
+}
